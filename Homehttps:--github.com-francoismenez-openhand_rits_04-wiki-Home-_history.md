@@ -5,5 +5,5 @@ https://www.spring-net.com/item/003/010/?p=4&wd_min=0.30&wd_max=2.90&d_min=3.00&
 
 Motor: Tower Pro, MicroServo SG92R, 6
 
-<img width="459", src="https://github.com/francoismenez/openhand_rits_04/blob/main/img/MSF05M01pinch2.jpg?raw=true">
+<img width="459" alt="er" src="https://github.com/francoismenez/openhand_rits_04/blob/main/img/MSF05M01pinch2.jpg?raw=true">
 
